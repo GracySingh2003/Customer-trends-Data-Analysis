@@ -164,5 +164,7 @@ Interactive dashboard created in Power BI including:
 - Visualization Techniques
 
 # 📸 Dashboard Preview
+![Snapshot of the Dashboard](https://github.com/GracySingh2003/Customer-trends-Data-Analysis/blob/main/Snapshot%20of%20the%20Dashboard.png)
+
 
 ⭐ *If you found this project useful, consider giving it a star!*
